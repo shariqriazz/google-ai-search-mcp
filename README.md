@@ -1,5 +1,7 @@
 # Google AI Search MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shariqriazz-google-ai-search-mcp-2be77af5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shariqriazz-google-ai-search-mcp-2be77af5)
+
 [![Smithery](https://smithery.ai/badge/ishariqriaz/google-ai-search-mcp)](https://smithery.ai/servers/ishariqriaz/google-ai-search-mcp)
 
 This project implements a Model Context Protocol (MCP) server that provides a comprehensive suite of Google AI-powered search and documentation tools specifically designed to help AI coders overcome LLM knowledge gaps and information limitations.
